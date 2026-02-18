@@ -59,17 +59,4 @@ Push to GitHub and enable **GitHub Pages** under `Settings > Pages` for instant 
 
 📧 [tebogomathaba09@gmail.com](mailto:tebogomathaba09@gmail.com)
 
-🔗 [LinkedIn Profile](https://www.google.com/search?q=%23)
-
-```
-
----
-
-### **Pro-Tip for your GitHub:**
-When you upload this to GitHub, make sure to take a high-quality screenshot of the website and save it as `preview.png` in your folder. Then, you can add this line to the top of your README to make it look even more professional:
-
-`![Portfolio Preview](preview.png)`
-
-**Would you like me to explain how to host this for free on GitHub Pages so your site is live in the next 5 minutes?**
-
-```
+🔗 [LinkedIn Profile](https://www.google.com/search?q=%
