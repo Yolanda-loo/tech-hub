@@ -59,4 +59,4 @@ Push to GitHub and enable **GitHub Pages** under `Settings > Pages` for instant 
 
 📧 [tebogomathaba09@gmail.com](mailto:tebogomathaba09@gmail.com)
 
-🔗 [LinkedIn Profile](https://www.google.com/search?q=%
+🔗 [[LinkedIn Profile](https://www.google.com/search?q=%](https://www.linkedin.com/in/tebogo-mathaba-835b42207/)
